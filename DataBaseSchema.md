@@ -18,3 +18,17 @@ $db=new DataBaseScema($schema,$inifile);
 1. DataBaseSchema::addTable
 2. DataBaseSchema::createBackup
 3. DataBaseSchema::restoreBackup
+
+# DataBaseSchema::addTable
+
+This method is designed to make it easier to add tables to a specified database schema. Given an array of column definitions, it attempts to add a table to your schema with a given name. Column definitions should include the column name, type, and attributes just as you would in a regular SQL query, but with each column as a value in an array.
+
+An example would be:
+
+```PHP
+$cols=array("`num` INT NOT NULL AUTO_INCREMENT PRIMARY KEY","`created` DATETIME","`modified` DATETIME","`name` VARCHAR(50) NOT NULL","`description` TEXT");
+$schema=new DataBaseSchema('test');
+$table=$schema->addTable('items',$cols);
+```
+
+In the above example a new table named 'items' is created with five (5) columns including a primary key. For the best results you'll want to ensure that each table as one column that is a primary key. The five columns are 1) num (this is an auto incrementing integer column and is also our primary key), 2) created (a date time column that might store the time index something was uploaded), 3) modified (just a copy of the first column, but might serve a different function in some example application, 4) name (just a short string, maybe it stores the file name of an item), and 5) description (a text column that could store notes). After creating the above example table, you might want to add start adding data do it right away, obviously this depends on your application and the reasons you chose to create the table, but either way this method returns a DataBaseTable instance representing the new table if it succeeds in creating it so you can start using it right away.
