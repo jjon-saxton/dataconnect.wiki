@@ -3,7 +3,7 @@
 Welcome to the dataconnect wiki! It has come to my attention, mostly by attempting to add some documentation to `README.md`, that this project requires some more comprehensive documentation. Therefore, we will use this wiki to provide documentation for each of the new classes and methods in this script including all variables and options you can pass.
 
 1. [DataBaseSchema](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema)
-    1. DataBaseSchema::addTable()
+    1. [DataBaseSchema::addTable](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemaaddtable)
     2. DataBaseSchema::createBackup()
     3. DataBaseSchema::restoreBackup()
 2. DataBaseTable
