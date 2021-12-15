@@ -44,3 +44,47 @@ $tables=$schema->showTables();
 ```
 
 What you do with this list is completely up to you!
+
+# DataBaseSchema::createBackup
+
+This method dumps the current database schema and all of its tables into either an .ini tree or into an SQL file. This file can then be downloaded locally and used with the next method to restore the database and all data within it. This feature is still expiremental and we suggest using an alternative backup solution, such as phpMyAdmin's backup functions rather than this method. It is, however, here if you need it for you particular application. It is simple to use:
+
+```PHP
+$schema=new DataBaseSchema('test');
+if ($schema->createBackup('./backup.sql'.'sql'))
+{
+    //do something such as direct a browser to the backup.sql so it can be easily downloaded
+}
+else
+{
+    //handle an error
+}
+```
+
+The above example would create a backup file named `backup.sql` in your application's working directory in SQL format. The first argument is a file name/path the second is a type.
+
+## Backup Types
+
+This method supports two backup types as of this moment:
+
+* `mis` which is an .ini file holding the data as well as table definitions and schema information, this is the default at this time
+* `sql` is an SQL document for migration purposes mostly. This feature is incomplete!
+
+# DataBaseSchema::restoreBackup
+
+This method is designed to take an array constructed from the .ini file created by the above method and recreate its contents in a new, blank schema. Remember that it takes an array, not a string or file name/path.
+
+```PHP
+$schema=new DataBaseSchema('production');
+$definition=parse_ini_file('./backup.ini');
+if ($schema->restoreBackup($definition))
+{
+    //show the user that the restoration worked
+}
+else
+{
+    //inform the user it did not work.
+}
+```
+
+As with the above method, this is experimental! The above example should copy the data in a `backup.ini` file that was created by the createBackup method into the new schema 'production'.
