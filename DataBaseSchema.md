@@ -17,8 +17,8 @@ $db=new DataBaseScema($schema,$inifile);
 
 1. [DataBaseSchema::addTable](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemaaddtable)
 2. [DataBaseSchema::showTables](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemashowtables)
-3. DataBaseSchema::createBackup
-4. DataBaseSchema::restoreBackup
+3. [DataBaseSchema::createBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemacreatebackup)
+4. [DataBaseSchema::restoreBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemarestorebackup)
 
 # DataBaseSchema::addTable
 
