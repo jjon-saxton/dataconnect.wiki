@@ -6,7 +6,7 @@ Welcome to the dataconnect wiki! It has come to my attention, mostly by attempti
 
 1. [DataBaseSchema](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema)
     1. [DataBaseSchema::addTable](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemaaddtable)
-    2. [DataBaseSchema::showTables](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemashowtables)
+    2. [DataBaseSchema::listTables](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemalisttables)
     3. [DataBaseSchema::createBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemacreatebackup)
     4. [DataBaseSchema::restoreBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemarestorebackup)
 2. [DataBaseTable](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable)
