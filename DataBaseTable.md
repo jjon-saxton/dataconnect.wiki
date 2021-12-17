@@ -256,3 +256,39 @@ $table=new DataBaseTable('test');
 $num=$table->getData($data);
 ```
 Once again $data could come directly from an HTML form.
+
+# DataBaseTable::emptyData
+
+If your application requires you to implement a function where you completely empty a table's data *without* removing the table itself, this method is exactly what you need. It takes no arguments and simply deletes every row in a table and resets any auto_increment values. It works like so
+
+```PHP
+$table=new DataBaseTable('test');
+if ($table->emptyData())
+{
+    //do something
+}
+```
+
+# DataBaseTable::dump
+
+This method is designed to dump the data within a table into a text file that can be downloaded later it takes only two options, a type (similar to the one in [DataBaseSchema::createBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemacreatebackup)) and/or a file name. If you wanted to dump the contents of your test table *before* you emptied it into an .sql file you could do so like this
+
+```PHP
+$table=new DataBaseTable('test');
+if ($table->dump('sql','./test.bak.sql'))
+{
+    //do something, maybe direct the browser to download the file
+}
+```
+
+# DataBaseTable:drop
+
+This method will complete remove a table. You should be careful when doing so. Consider implementing checks to ensure the user wants this done as it is non-recoverable. If you want to use it, however, it is very easy.
+
+```PHP
+$table=new DataBaseTable('test');
+if ($table->drop)
+{
+    //do something
+}
+```
