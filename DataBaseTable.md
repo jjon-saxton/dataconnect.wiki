@@ -287,7 +287,7 @@ This method will complete remove a table. You should be careful when doing so. C
 
 ```PHP
 $table=new DataBaseTable('test');
-if ($table->drop)()
+if ($table->drop())
 {
     //do something
 }
