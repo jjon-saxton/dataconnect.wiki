@@ -16,7 +16,7 @@ $db=new DataBaseScema($schema,$inifile);
 ## Methods Available
 
 1. [DataBaseSchema::addTable](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemaaddtable)
-2. [DataBaseSchema::showTables](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemashowtables)
+2. [DataBaseSchema::listTables](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemalisttables)
 3. [DataBaseSchema::createBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemacreatebackup)
 4. [DataBaseSchema::restoreBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemarestorebackup)
 
@@ -27,7 +27,7 @@ This method is designed to make it easier to add tables to a specified database 
 An example would be:
 
 ```PHP
-$cols=array("`num` INT NOT NULL AUTO_INCREMENT PRIMARY KEY","`created` DATETIME","`modified` DATETIME","`name` VARCHAR(50) NOT NULL","`description` TEXT");
+$cols=array('num'=>"INT NOT NULL AUTO_INCREMENT PRIMARY KEY",'created'=>"DATETIME",'modified'=>"DATETIME",'name'=>"VARCHAR(50) NOT NULL",'description'=>"TEXT");
 $schema=new DataBaseSchema('test');
 $table=$schema->addTable('items',$cols);
 ```
