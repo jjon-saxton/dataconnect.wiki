@@ -9,14 +9,14 @@ Welcome to the dataconnect wiki! It has come to my attention, mostly by attempti
     2. [DataBaseSchema::showTables](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemashowtables)
     3. [DataBaseSchema::createBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemacreatebackup)
     4. [DataBaseSchema::restoreBackup](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseSchema#databaseschemarestorebackup)
-2. DataBaseTable
-    1. DataBaseTable::getFields
-    2. DataBaseTable::updateFields
-    3. DataBaseTable::getData
-    4. DataBaseTable::getDataByQuery
-    5. DataBaseTable::updateData
-    6. DataBaseTable::deleteData
-    7. DataBaseTable::putData
-    8. DataBaseTable::emptyData
-    9. DataBaseTable::dump
-   10. DataBaseTable::drop
+2. [DataBaseTable](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable)
+    1. [DataBaseTable::getFields](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetablegetfields)
+    2. [DataBaseTable::updateFields](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetableupdatefields)
+    3. [DataBaseTable::getData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetablegetdata)
+    4. [DataBaseTable::getDataByQuery](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetablegetbyquery)
+    5. [DataBaseTable::updateData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetableupdatedata)
+    6. [DataBaseTable::deleteData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetabledeletedata)
+    7. [DataBaseTable::putData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetableputdata)
+    8. [DataBaseTable::emptyData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetableemptydata)
+    9. [DataBaseTable::dump](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetabledump)
+   10. [DataBaseTable::drop](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetabledrop)
