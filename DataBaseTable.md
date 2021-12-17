@@ -27,16 +27,16 @@ Just remember, easiest execution requires a good .ini file, but may be less flex
 
 ## Methods
 
-* DataBaseTable::getFields
-* DataBaseTable::updateFields
-* DataBaseTable::getData
-* DataBaseTable::getByQuery
-* DataBaseTable::updateData
-* DataBaseTable::deleteData
-* DataBaseTable::putData
-* DataBaseTable::emptyData
-* DataBaseTable::dump
-* DataBaseTable::drop
+1. [DataBaseTable::getFields](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetablegetfields)
+2. [DataBaseTable::updateFields](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetableupdatefields)
+3. [DataBaseTable::getData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetablegetdata)
+4. [DataBaseTable::getDataByQuery](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetablegetbyquery)
+5. [DataBaseTable::updateData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetableupdatedata)
+6. [DataBaseTable::deleteData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetabledeletedata)
+7. [DataBaseTable::putData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetableputdata)
+8. [DataBaseTable::emptyData](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetableemptydata)
+9. [DataBaseTable::dump](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetabledump)
+10. [DataBaseTable::drop](https://github.com/jjon-saxton/dataconnect/wiki/DataBaseTable#databasetabledrop)
 
 # DataBaseTable::getFields
 
